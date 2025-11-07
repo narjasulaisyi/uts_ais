@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | Photomatics</title>
+    <link rel="icon" href="image/photomatics logo.png">
+    <link rel="stylesheet" href="registration.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<nav class="nav">
+    <div class="logo">
+      <img src="image/photomatics logo.png" alt="Logo Photomatics">
+      <h1 style="color: #841a0c;">Photomatics</h1>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="registration.html" class="active">Registration</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <section class="hero">
+    <img src="image/Photomatics header.jpeg" alt="Event cover" class="hero-image">
+    <div class="hero-overlay">
+      <h2>Regist Now! ✨</h2>
+      <p>Photobooth, instant prints, digital album, & custom frames — paket mulai dari event intimate hingga festival.</p>
+    </div>
+  </section>
+
+    <section class="register-section">
+    <h2>Formulir Pendaftaran Pemotretan</h2>
+    <p class="register-intro">
+      Silakan isi data di bawah ini untuk mendaftar sesi foto di <b>Photomatics Studio</b>.
+    </p>
+
+    <form class="register-form" enctype="multipart/form-data">
+      <label for="fullname">Nama Lengkap</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Masukkan nama lengkap Anda" required>
+
+      <label for="email">Alamat Email</label>
+      <input type="email" id="email" name="email" placeholder="Masukkan email aktif" required>
+
+      <label for="phone">Nomor WhatsApp</label>
+      <input type="tel" id="phone" name="phone" placeholder="Masukkan nomor WA aktif" required>
+
+      <label for="date">Tanggal Pemotretan</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="package">Pilih Paket Foto</label>
+      <select id="package" name="package" required>
+        <option value="">-- Pilih Paket --</option>
+        <option value="personal">📷 Personal Session</option>
+        <option value="couple">💞 Couple Session</option>
+        <option value="group">👨‍👩‍👧 Group/Family</option>
+        <option value="graduation">🎓 Graduation Session</option>
+      </select>
+
+      <label for="notes">Catatan Tambahan (opsional)</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="Contoh: Mau background putih dan gaya kasual."></textarea>
+
+      <button type="submit">Kirim Pendaftaran</button>
+    </form>
+  </section>
+        <script> let konfirmasi = confirm("Kamu yakin ingin mendaftar?") 
+        if (konfirmasi) { alert("YA") } 
+        else { alert("TIDAK") } 
+        </script> 
+        <script> 
+        alert("Baik! Pastikan isi data kamu dengan tepat ya!") 
+        </script>
+
+  <footer>
+    <p>📸 Photomatics — Mengabadikan Senyuman Sejak 2019</p>
+    <div class="contact-icons">
+      <a href="https://wa.me/6282125745426" target="_blank" class="icon wa">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="mailto:photomatics@gmail.com" class="icon email">
+              <i class="fa-solid fa-envelope"></i> Email
+            </a>
+            <a href="https://www.instagram.com/photomaticsid" target="_blank" class="icon ig">
+              <i class="fa-brands fa-instagram"></i> Instagram
+            </a>
+    </div>
+    <p class="copy">© 2025 Photomatics. All rights reserved.</p>
+  </footer>
+</body>
+</html>
